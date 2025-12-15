@@ -151,6 +151,11 @@ analysis_plots/
 *.h5
 *.hdf5
 
+# Large CSV files (exceed GitHub 100MB limit)
+BooT/data/Mendeley_data/100_Batches_IndPenSim_V3.csv
+BooT/data/**/*.csv
+!BooT/data/**/*Statistics.csv
+
 # Jupyter notebook checkpoints
 .ipynb_checkpoints/
 
