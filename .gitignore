@@ -127,3 +127,46 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Project-specific ignores
+# Training logs and outputs
+logs/
+*.log
+*.pt
+*.pth
+*.ckpt
+
+# Processed data
+processed_data/
+*.pkl
+
+# Analysis results (can be regenerated)
+analysis_boot_results/
+analysis_plots/
+*.csv
+!BooT/data/**/*.csv
+
+# Large data files (if not needed in repo)
+*.zip
+*.h5
+*.hdf5
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+__pycache__/
+*.pyc

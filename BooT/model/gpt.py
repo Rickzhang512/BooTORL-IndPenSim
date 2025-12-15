@@ -9,6 +9,12 @@ import torch.nn as nn
 from torch.nn import functional as F
 
 # The codes have been modified from https://github.com/jannerm/trajectory-transformer.
+# 基于GPT-2的模型，用于生成轨迹
+# EinLinear: 用于将输入的隐藏状态映射到输出空间
+# CausalSelfAttention: 用于计算自注意力
+# Block: 用于计算块内的自注意力
+# GPT: 用于生成轨迹
+
 
 class EinLinear(nn.Module):
     def __init__(self, n_models, in_features, out_features, bias):
